@@ -3,13 +3,13 @@
 ## Project Description
 An interactive video game project that combines point-and-click simulator game mechanics, visual novel elements, and classic arcade shoot 'em up gameplay. The game takes a subversive twist when the player, controlling the avatar of a North Pole elf, begins to realize that the capitalist focus on the holiday season yields deadly consequences...
 ### (ONLINE USE)
-1. On the Patchwork repository, click **github-pages** under **Deployments** on the right side of the page.
+1. On the Jollywood repository, click **github-pages** under **Deployments** on the right side of the page.
 2. Within **github-pages** click on latest deployment at the top of the screen.
-3. **OR** access live page with this URL: **https://br907888.github.io/patchwork/**
+3. **OR** access live page with this URL: **https://br907888.github.io/jollyland/**
 
 ## Assets
-- All image assets were produced digitally by Brock Adams using Krita.
-- Title Font "Mixgrund Font" by Drizy Font. Copyright Free under Fair Use
+- All image assets were produced digitally by Brock Adams using PixilArt.
+- Game Font "PixelPurl Font" by HipFonts. Copyright Free under Fair Use
 
 1. Devil Tarot Card | assets/devil.png | Image |
 2.  Emperor Tarot Card | assets/emperor.png | Image |
