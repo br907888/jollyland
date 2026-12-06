@@ -8,7 +8,7 @@ An interactive video game project that combines point-and-click simulator game m
 3. **OR** access live page with this URL: **https://br907888.github.io/jollyland/**
 
 ## Assets
-- All image assets were produced digitally by Brock Adams using PixilArt. No AI was used in their production
+- All image assets were produced digitally by Brock Adams using PixilArt.
 - Game Font "PixelPurl Font" by HipFonts. Copyright Free under Fair Use
 
 1. Blitz Dialogue Background 1 | assets/blitzbg1.png | Image |
@@ -26,11 +26,11 @@ An interactive video game project that combines point-and-click simulator game m
 13. Bo Fight Background | assets/bofightbg.png | Image |
 14. Defeated Bo Character Sprite | assets/boko.png | Image |
 15. Sad Bo Character Sprite | assets/bosad.png | Image |
-16. Bo Fight Background | assets/bofightbg.png | Image |
-17. Bo Fight Background | assets/bofightbg.png | Image |
-18. Bo Fight Background | assets/bofightbg.png | Image |
-19. Bo Fight Background | assets/bofightbg.png | Image |
-20. Bo Fight Background | assets/bofightbg.png | Image |
+16. Bo Happy Character Sprite | assets/bohappy.png | Image |
+17. Bow Sprite | assets/bow.png | Image |
+18. Tutorial Screen Background | assets/elfbg.png | Image |
+19. Tutorial Screen E.L.F. Graphic | assets/elf.png | Image |
+20. Game Font | assets/gamefont.ttf | Font |
 21. Bo Fight Background | assets/bofightbg.png | Image |
 22. Bo Fight Background | assets/bofightbg.png | Image |
 23. Bo Fight Background | assets/bofightbg.png | Image |
