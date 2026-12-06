@@ -31,18 +31,18 @@ An interactive video game project that combines point-and-click simulator game m
 18. Tutorial Screen Background | assets/elfbg.png | Image |
 19. Tutorial Screen E.L.F. Graphic | assets/elf.png | Image |
 20. Game Font | assets/gamefont.ttf | Font |
-21. Bo Fight Background | assets/bofightbg.png | Image |
-22. Bo Fight Background | assets/bofightbg.png | Image |
-23. Bo Fight Background | assets/bofightbg.png | Image |
-24. Bo Fight Background | assets/bofightbg.png | Image |
-25. Bo Fight Background | assets/bofightbg.png | Image |
-26. Bo Fight Background | assets/bofightbg.png | Image |
-27. Bo Fight Background | assets/bofightbg.png | Image |
-28. Bo Fight Background | assets/bofightbg.png | Image |
-29. Bo Fight Background | assets/bofightbg.png | Image |
-30. Bo Fight Background | assets/bofightbg.png | Image |
-31. Bo Fight Background | assets/bofightbg.png | Image |
-32. Bo Fight Background | assets/bofightbg.png | Image |
-33. Bo Fight Background | assets/bofightbg.png | Image |
-34. Bo Fight Background | assets/bofightbg.png | Image |
-35. Bo Fight Background | assets/bofightbg.png | Image |
+21. Big Nick Character Background 1 | assets/nickbg.png | Image |
+22. Big Nick Character Background 2 | assets/nickbg2.png | Image |
+23. Big Nick Fight Character Sprite | assets/nickblast.png | Image |
+24. Big Nick Evil Character Sprite | assets/nickevil.png | Image |
+25. Big Nick Fight Background | assets/nickfightbg.png | Image |
+26. Big Nick Happy Character Sprite | assets/nickhappy.png | Image |
+27. Defeated Big Nick Character Sprite | assets/nickko.png | Image |
+28. Big Nick Laugh Character Sprite | assets/nicklaugh.png | Image |
+29. Present Sprite | assets/present.png | Image |
+30. Sprite Character Sprite | assets/sprite.png | Image |
+31. Text Box Background | assets/textbox.png | Image |
+32. Pologue/Epilogue Background | assets/textcard.png | Image |
+33. Title Screen Background | assets/titlecard.png | Image |
+34. Title Screen Replay Background | assets/titlecardreplay.png | Image |
+35. Wrap Presents Section Background | assets/wrapbg.png | Image |
