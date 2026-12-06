@@ -1,0 +1,27 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: black;
+  font-family: "gameFont";
+  overflow: hidden;
+}
+p{
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 60px;
+  margin-left: 750px;
+  margin-top: 280px;
+  
+}
+canvas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@font-face{
+  font-family: "gameFont";
+  src: url("assets/gamefont.ttf") format("truetype");
+}
