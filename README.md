@@ -11,16 +11,38 @@ An interactive video game project that combines point-and-click simulator game m
 - All image assets were produced digitally by Brock Adams using PixilArt.
 - Game Font "PixelPurl Font" by HipFonts. Copyright Free under Fair Use
 
-1. Devil Tarot Card | assets/devil.png | Image |
-2.  Emperor Tarot Card | assets/emperor.png | Image |
-3.  Empress Tarot Card | assets/jump.wav | Image |
-4. Title Card Art | assets/empressnew.png | Image |
-5. Heart Art | assets/heart.png | Image |
-6. Hermit Tarot Card | assets/hermitnew.png | Image|
-7. Lovers Tarot Card | assets/lovers.png | Image|
-8. Title Font | assets/patchtitle.tff | Text Font |
-9. The Scrier Character Art | assets/scrier.png | Image |
-10. Strength Tarot Card | assets/strengthnew.png | Image |
-11. Sun Tarot Card | assets/sun.png | Image |
-12. Temperance Tarot Card | assets/temperance.png | Image |
-13. Tower Tarot Card | assets/tower.png | Image |
+1. Blitz Dialogue Background 1 | assets/blitzbg1.png | Image |
+2. Blitz Dialogue Background 2 | assets/blitzbg2.png | Image |
+3. Blitz Dialogue Background 3 | assets/blitzbg3.png | Image |
+4. Blitz Evil Character Sprite | assets/blitzevil.png | Image |
+5. Blitz Fight Background | assets/blitzfightbg.png | Image |
+6. Blitz Happy Character Sprite | assets/blitzhappy.png | Image |
+7. Defeated Blitz Character Sprite | assets/blitzko.png | Image |
+8. Sad Blitz Character Sprite | assets/blitzsad.png | Image |
+9. Bo Dialogue Background 1 | assets/bobg1.png | Image |
+10. Bo Dialogue Background 2 | assets/bobg2.png | Image |
+11. Bo Dialogue Background 3 | assets/bobg3.png | Image |
+12. Bo Evil Character Sprite | assets/boevil.png | Image |
+13. Bo Fight Background | assets/bofightbg.png | Image |
+14. Defeated Bo Character Sprite | assets/boko.png | Image |
+15. Sad Bo Character Sprite | assets/bosad.png | Image |
+16. Bo Fight Background | assets/bofightbg.png | Image |
+17. Bo Fight Background | assets/bofightbg.png | Image |
+18. Bo Fight Background | assets/bofightbg.png | Image |
+19. Bo Fight Background | assets/bofightbg.png | Image |
+20. Bo Fight Background | assets/bofightbg.png | Image |
+21. Bo Fight Background | assets/bofightbg.png | Image |
+22. Bo Fight Background | assets/bofightbg.png | Image |
+23. Bo Fight Background | assets/bofightbg.png | Image |
+24. Bo Fight Background | assets/bofightbg.png | Image |
+25. Bo Fight Background | assets/bofightbg.png | Image |
+26. Bo Fight Background | assets/bofightbg.png | Image |
+27. Bo Fight Background | assets/bofightbg.png | Image |
+28. Bo Fight Background | assets/bofightbg.png | Image |
+29. Bo Fight Background | assets/bofightbg.png | Image |
+30. Bo Fight Background | assets/bofightbg.png | Image |
+31. Bo Fight Background | assets/bofightbg.png | Image |
+32. Bo Fight Background | assets/bofightbg.png | Image |
+33. Bo Fight Background | assets/bofightbg.png | Image |
+34. Bo Fight Background | assets/bofightbg.png | Image |
+35. Bo Fight Background | assets/bofightbg.png | Image |
