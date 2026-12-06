@@ -8,7 +8,7 @@ An interactive video game project that combines point-and-click simulator game m
 3. **OR** access live page with this URL: **https://br907888.github.io/jollyland/**
 
 ## Assets
-- All image assets were produced digitally by Brock Adams using PixilArt.
+- All image assets were produced digitally by Brock Adams using PixilArt. No AI was used in their production
 - Game Font "PixelPurl Font" by HipFonts. Copyright Free under Fair Use
 
 1. Blitz Dialogue Background 1 | assets/blitzbg1.png | Image |
