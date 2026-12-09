@@ -1,5 +1,5 @@
 let cnv;
-let gameState = "title"
+let gameState = "act25"
 let timeLimit = 60000;
 let startTime
 let timeUp = false;
@@ -18,7 +18,7 @@ let nickShots = [];
 let playerShots = [];
 let shotCooldown = 0;
 let press = 0;
-let psCooldown = 300;
+let psCooldown = 500;
 let present;
 let bow;
 let boArt;
@@ -53,6 +53,7 @@ let wrapBg;
 let titleCard;
 let titleCardReplay;
 let textCard;
+let shootClear = true;
 async function setup(){
   cnv= createCanvas(800, 600);
   centerCanvas();
@@ -1178,14 +1179,16 @@ bo = {
       }
     }
     else if(bo.hp > 0 && player.hp >0){
-      if(keyCode ==32 && millis()-press>psCooldown){
+      if(keyCode === 32 && shootClear === true){
         playerShots.push({
           x: player.x,
           y: player.y,
           vy: -9,
           r:10,
         })
-        press = millis();
+        shootClear = false;
+        return false
+        //press = millis();
       }
     }
   }
@@ -1215,14 +1218,15 @@ blitz = {
       }
     }
     else if(blitz.hp > 0 && player.hp >0){
-      if(keyCode ==32 && millis()-press>psCooldown){
+      if(keyCode ==32 && shootClear === true){
         playerShots.push({
           x: player.x,
           y: player.y,
           vy: -9,
           r:10,
         })
-        press = millis();
+        shootClear = false;
+        return false
       }
     }
   }
@@ -1250,14 +1254,15 @@ nick = {
       }
     }
     else if(nick.hp > 0 && player.hp >0){
-      if(keyCode ==32 && millis()-press>psCooldown){
+      if(keyCode ==32 && shootClear === true){
         playerShots.push({
           x: player.x,
           y: player.y,
           vy: -9,
           r:10,
         })
-        press = millis();
+        shootClear = false;
+        return false
       }
     }
   }
@@ -1327,4 +1332,11 @@ if(gameState === "title"){
   }
   }
 }
+     function keyReleased(){
+       if(keyCode === 32){
+         shootClear = true;
+       }
+     }
+
+
 
