@@ -1,5 +1,5 @@
 let cnv;
-let gameState = "act25"
+let gameState = "title"
 let timeLimit = 60000;
 let startTime
 let timeUp = false;
