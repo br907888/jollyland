@@ -1011,7 +1011,7 @@ function drawWrap(){
   image(wrapBg,0,0);
   rectMode(CENTER);
   let elapsed = millis()-startTime;
-  let timeLeft = max(0, ceil((timeLimit-elapsed) / 1000));
+  let timeLeft = max(0, (timeLimit-elapsed));
   if (timeLeft === 0){
     timeUp = true;
   }
