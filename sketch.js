@@ -1030,7 +1030,7 @@ function drawWrap(){
   for (let x= conveyOffset; x < width; x+= 70){
    line(x,395,x,205)
   }
-  if(!timeUp && frameCount % 90 === 0){
+  if(!timeUp && frameCount % 120 === 0){
     makeBoxes();
   }
   
